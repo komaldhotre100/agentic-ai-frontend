@@ -108,6 +108,13 @@ export default function FarmerForm() {
           <p><strong>Market price (avg):</strong> ₹{results.marketPrice}</p>
           <p><strong>Weather risk:</strong> {results.weatherRisk}</p>
 
+          {/* ✅ Add Actionable Advice here */}
+    {results.actionableAdvice && (
+      <p style={{ color: "darkred", fontWeight: "bold" }}>
+        💡 Actionable Advice: {results.actionableAdvice}
+      </p>
+    )}
+
           <h3 style={styles.subHeading}>🤝 Buyer Options</h3>
           <ul style={styles.list}>
             {filteredOptions.map((opt) => (
